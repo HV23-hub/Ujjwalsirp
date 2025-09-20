@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/Ujjwalsirp/static/css/main.c80aeab6.css",
+    "main.js": "/Ujjwalsirp/static/js/main.877aeec5.js",
+    "static/js/239.499f55e3.chunk.js": "/Ujjwalsirp/static/js/239.499f55e3.chunk.js",
+    "static/js/977.6529e468.chunk.js": "/Ujjwalsirp/static/js/977.6529e468.chunk.js",
+    "static/js/455.1596ca5a.chunk.js": "/Ujjwalsirp/static/js/455.1596ca5a.chunk.js",
+    "static/js/453.f0344518.chunk.js": "/Ujjwalsirp/static/js/453.f0344518.chunk.js",
+    "index.html": "/Ujjwalsirp/index.html",
+    "main.c80aeab6.css.map": "/Ujjwalsirp/static/css/main.c80aeab6.css.map",
+    "main.877aeec5.js.map": "/Ujjwalsirp/static/js/main.877aeec5.js.map",
+    "239.499f55e3.chunk.js.map": "/Ujjwalsirp/static/js/239.499f55e3.chunk.js.map",
+    "977.6529e468.chunk.js.map": "/Ujjwalsirp/static/js/977.6529e468.chunk.js.map",
+    "455.1596ca5a.chunk.js.map": "/Ujjwalsirp/static/js/455.1596ca5a.chunk.js.map",
+    "453.f0344518.chunk.js.map": "/Ujjwalsirp/static/js/453.f0344518.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c80aeab6.css",
+    "static/js/main.877aeec5.js"
+  ]
+}
